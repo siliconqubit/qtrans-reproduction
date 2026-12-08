@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Downloaded / derived datasets (rebuilt by `python src/data.py`)
+data/
+
+# Model checkpoints (large binaries; JSON logs are kept)
+results/**/*.pt
+*.pth
+*.ckpt
+
+# Logs / editor / OS
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the original QTrans paper and this reproduction."
+title: "QTrans reproduction: Gaussian-projected quantum multi-head self-attention on MR/CR/MPQA"
+authors:
+  - family-names: "siliconqubit"
+    website: "https://github.com/siliconqubit"
+date-released: "2026-12-08"
+license: MIT
+references:
+  - type: article
+    title: "QTrans: A Quantum Transformer for Sentiment Classification"
+    authors:
+      - family-names: "Zhao"
+        given-names: "Ren-Xin"
+      - family-names: "Huang"
+        given-names: "Xinjie"
+      - family-names: "Liu"
+        given-names: "Yahong"
+      - family-names: "Ye"
+        given-names: "Maoyu"
+      - family-names: "Shi"
+        given-names: "Jinjing"
+      - family-names: "Wang"
+        given-names: "Shi"
+      - family-names: "Wang"
+        given-names: "Yaonan"
+    year: 2026
+    journal: "arXiv preprint"
+    eprint: "2609.12011"
+    archive-prefix: "arXiv"
+    url: "https://arxiv.org/abs/2609.12011"
